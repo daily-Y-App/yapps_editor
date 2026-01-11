@@ -382,19 +382,6 @@
                     "_type": "String",
                     "value_": "primary"
                 }
-            },
-            {
-                "_id_": 346,
-                "_type": "JavaActivity",
-                "debug": {
-                    "_id_": 351,
-                    "_type": "Debug"
-                },
-                "name": {
-                    "_id_": 347,
-                    "_type": "String",
-                    "value_": "JavaActivity1"
-                }
             }
         ]
     },
